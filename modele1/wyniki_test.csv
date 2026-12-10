@@ -1,0 +1,4 @@
+﻿model;MAE;RMSE;R2;MAE_val;epoki;parametry;poprawa_MAE_vs_odniesienie
+Punkt odniesienia;5,332;6,88;0,73;5,287;0;-;+0.0%
+MLP;4,902;6,303;0,773;4,57;27;lr=0.001, ukryte=64, warstwy=2, dropout=0.2, batch=256;+8.1%
+LSTM;4,486;5,848;0,805;4,323;46;lr=0.001, ukryte=64, warstwy=2, dropout=0.2, batch=256;+15.9%

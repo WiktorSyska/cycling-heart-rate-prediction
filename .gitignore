@@ -1,0 +1,15 @@
+# surowe dane z GPS
+*.fit
+*.FIT
+*.zip
+garmin/
+csv/
+
+# dane pochodne (tętno, daty, ID jazd)
+dane_model/
+dane_app/
+wyniki/
+
+# materiały z uczelni
+wykłady/
+*.pdf

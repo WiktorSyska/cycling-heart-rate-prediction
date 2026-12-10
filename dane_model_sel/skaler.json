@@ -1,0 +1,41 @@
+{
+  "metoda": "minmax",
+  "cechy": {
+    "heart_rate": {
+      "min": 66.0,
+      "max": 188.0
+    },
+    "grade_pct": {
+      "min": -25.0,
+      "max": 21.199392647767315
+    },
+    "power_est_w": {
+      "min": 0.0,
+      "max": 1000.0
+    },
+    "work_cum_kj": {
+      "min": 0.0,
+      "max": 2460.6666666666665
+    },
+    "elapsed_s": {
+      "min": 0.0,
+      "max": 17945.0
+    },
+    "speed_kmh": {
+      "min": 3.024,
+      "max": 79.4304
+    }
+  },
+  "cel": "heart_rate",
+  "okno_s": 120,
+  "horyzont_s": 30,
+  "krok_s": 5,
+  "kolejnosc_cech": [
+    "heart_rate",
+    "grade_pct",
+    "power_est_w",
+    "work_cum_kj",
+    "elapsed_s",
+    "speed_kmh"
+  ]
+}

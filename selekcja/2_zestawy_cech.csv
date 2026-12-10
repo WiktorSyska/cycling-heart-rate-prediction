@@ -1,0 +1,15 @@
+﻿liczba_cech;dodana_cecha;cechy;MAE_val;RMSE_val;R2_val;epoki;wybrany
+1;-;heart_rate;5,0326;6,6044;0,7725;26;False
+2;climb_cum_m;heart_rate climb_cum_m;5,0538;6,6115;0,7721;35;False
+3;elapsed_s;heart_rate climb_cum_m elapsed_s;5,031;6,5811;0,7742;40;False
+4;work_cum_kj;heart_rate climb_cum_m elapsed_s work_cum_kj;5,007;6,5257;0,7779;33;False
+5;grade_pct;heart_rate climb_cum_m elapsed_s work_cum_kj grade_pct;4,552;6,0096;0,8117;56;False
+6;temp_air_c;heart_rate climb_cum_m elapsed_s work_cum_kj grade_pct temp_air_c;4,4785;5,9111;0,8178;60;True
+7;altitude;heart_rate climb_cum_m elapsed_s work_cum_kj grade_pct temp_air_c altitude;4,6276;6,0985;0,8061;24;False
+8;humidity_pct;heart_rate climb_cum_m elapsed_s work_cum_kj grade_pct temp_air_c altitude humidity_pct;4,603;6,0568;0,8087;41;False
+9;power_est_w;heart_rate climb_cum_m elapsed_s work_cum_kj grade_pct temp_air_c altitude humidity_pct power_est_w;4,5032;5,9334;0,8164;26;False
+10;crosswind_kmh;heart_rate climb_cum_m elapsed_s work_cum_kj grade_pct temp_air_c altitude humidity_pct power_est_w crosswind_kmh;4,5085;5,9429;0,8158;28;False
+11;headwind_kmh;heart_rate climb_cum_m elapsed_s work_cum_kj grade_pct temp_air_c altitude humidity_pct power_est_w crosswind_kmh headwind_kmh;4,5199;5,9503;0,8154;27;False
+12;speed_kmh;heart_rate climb_cum_m elapsed_s work_cum_kj grade_pct temp_air_c altitude humidity_pct power_est_w crosswind_kmh headwind_kmh speed_kmh;4,5129;5,9625;0,8146;26;False
+13;start_hour;heart_rate climb_cum_m elapsed_s work_cum_kj grade_pct temp_air_c altitude humidity_pct power_est_w crosswind_kmh headwind_kmh speed_kmh start_hour;4,5511;5,9845;0,8132;26;False
+14;days_since_prev;heart_rate climb_cum_m elapsed_s work_cum_kj grade_pct temp_air_c altitude humidity_pct power_est_w crosswind_kmh headwind_kmh speed_kmh start_hour days_since_prev;4,4937;5,9076;0,818;36;False

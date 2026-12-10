@@ -1,0 +1,15 @@
+﻿cecha;opis;wzrost_MAE_bpm;odch_std
+heart_rate;Tętno (historia);9,0437;0,0844
+work_cum_kj;Skumulowana praca;1,3234;0,0194
+elapsed_s;Czas od startu;0,8344;0,0169
+power_est_w;Szacowana moc;0,6455;0,0042
+grade_pct;Nachylenie;0,4736;0,0105
+speed_kmh;Prędkość;0,0759;0,0073
+temp_air_c;Temperatura powietrza;0,0363;0,001
+start_hour;Godzina startu;0,0276;0,0094
+days_since_prev;Dni od poprzedniej jazdy;0,0238;0,0049
+headwind_kmh;Wiatr czołowy;0,0228;0,0033
+climb_cum_m;Skumulowane przewyższenie;0,0221;0,0049
+altitude;Wysokość;-0,0036;0,0024
+crosswind_kmh;Wiatr boczny;-0,0112;0,0009
+humidity_pct;Wilgotność;-0,0319;0,0048
